@@ -1,0 +1,23 @@
+.tag {
+    display: inline-block;
+    // width: 88px;
+    margin: 0 auto 10px;
+    background-color: #E8E8E8;
+    color: #246EB7;
+    font-size: 1.4rem;
+    font-family: 'Helvetica Neue';
+    padding: 4px;
+    text-align: center;
+    // font-weight: 600;
+}
+
+.tag-web {
+    display: block;
+    width: 88px;
+    
+}
+
+.tag-blog {
+    margin-top: 16px;
+    font-weight: 600;
+}

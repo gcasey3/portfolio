@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Takao Workation</title>
+    <meta name="description" content="高尾でワーケーションできる施設のサイト">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/contact.css">
+    <link href="./assets/images/favicon.png" rel="icon" type="image/x-icon" />
+</head>
+<body>
+    <div id="splash">
+        <div id="splash-logo">loading...</div>
+        <!--/splash--></div>
+        <div class="splashbg"></div>
+        <!---画面遷移用-->
+        <div id="splash-container">
+        <!--/container--></div>
+
+    <div class="container">
+        <header class="siteHeader">
+            <div class="inner">
+                <h1 class="logo"><a href="./index.html"><img src="./assets/images/logo.svg" alt="logo"></a></h1>
+                <nav id="globalNav" class="globalNav">
+                    <ul class="globalNav_list">
+                        <li class="globalNav_item"><a href="./index.html">Home<span>ホーム</span></a></li>
+                        <li class="globalNav_item"><a href="./workspace.html">Workspace<span>ワークスペース</span></a></li>
+                        <li class="globalNav_item"><a href="./interview.html">Interview<span>インタビュー</span></a></li>
+                        <li class="globalNav_item"><a href="./contact.html">Contact<span>お問い合わせ</span></a></li>
+                    </ul>
+                </nav>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </header>
+        <main>
+            <section class="contact-form">
+                <h2>お問い合わせ</h2>
+                <p>ワーケーションに関するお問い合せは以下の<br>フォームから承っております。必須の項目を記入の上お問い合わせください。</p>
+                <div>
+                    <form class="inquiry_form" action="contact.html" method="get">
+                        <div class="inquiry_form_category">
+                            <div class="inquiry_form_category_child">
+                                <label class="inquiry_form_category--name" for="">お問い合わせ種別*</label>
+                            </div>
+                            <div class="inquiry_form_category_child">
+                                <input type="radio" name="form_reply-method"><label class="form_reply_method_1">ワーケーションについて</label>
+                                <input type="radio" name="form_reply-method"><label class="form_reply_method_2">その他</label>
+                            </div>
+                        </div>
+                       
+                        <div class="form_item">
+                            <label for="form_workspace">施設*</label>
+                            <input id="form_workspace" type="text" placeholder="ex. タカオネ" required>
+                        </div>
+                        <div class="form_item">
+                            <label for="form_name">氏名*</label>
+                            <input id="form_name" type="text" name="name" placeholder="山田太郎" required>
+                        </div>
+                        <div class="form_item">
+                            <label for="form_company">会社</label>
+                            <input id="form_company" type="text" placeholder="株式会社タカオワーケーション">
+                        </div>
+                        <div class="form_item">
+                            <label for="form_email">メールアドレス</label>
+                            <input id="form_email" type="email" placeholder="workation@takao.com">
+                        </div>
+                        <div class="form_item">
+                            <label for="form_telephone">お電話番号</label>
+                            <input id="form_telephone" type="text" placeholder="090-1234-5678">
+                        </div>
+                        <div class="form_item">
+                            <label for="form_inquiry_detail">お問い合わせ内容</label>
+                            <textarea name="" id="form_inquiry_detail"  placeholder="お問い合わせ内容を入力してください"></textarea>
+                        </div>
+                        <input class="form_send btn" type="submit" value="送信">
+                    </form>
+                </div>
+            </section>
+            <footer class="contact">
+                <div class="contact_parent">
+                    <div class="contact_child">
+                        <img src="./assets/images/logo.svg" alt="logo">
+                    </div>
+                    <div class="contact_child">
+                        <ul>
+                            <li><a href="https://www.youtube.com/"><img src="./assets/images/youtube.svg" alt="youtube"></a></li>
+                            <li><a href="https://www.instagram.com/"><img src="./assets/images/instagram.svg" alt="instagram"></a></li>
+                            <li><a href="https://www.facebook.com/"><img src="./assets/images/facebook.svg" alt="facebook"></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </footer>
+        </main>
+    
+    </div>
+    <script src="./assets/js/main.js"></script>
+</body>
+    <footer class="siteFooter"> 
+        <p><small>&copy; 2024 Takao Workation</small></p>
+    </footer>
+</html>

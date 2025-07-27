@@ -1,0 +1,181 @@
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    margin: 12rem 0;
+    // grid-auto-rows: 200px;
+    align-items: stretch;
+    // gap: 10px;
+    @include max(md) {
+        margin-top: 4rem;
+        display: flex;
+        flex-direction: column;
+        gap: 4rem;
+    }
+}
+
+.grid-item {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.grid-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.grid-item:hover img {
+    transform: scale(1.05);
+}
+
+
+
+// .grid-item:hover::after {
+//     opacity: 1;
+// }
+
+// .grid-item:hover::after {
+//     opacity: 1;
+//     transform: translateY(0);
+// }
+
+// .grid-item:hover {
+//     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+// }
+
+// .grid-item::before {
+//     content: "";
+//     position: absolute;
+//     top: 0;
+//     left: 0;
+//     right: 0;
+//     bottom: 0;
+//     background: rgba(36, 110, 183, 0.9);
+//     opacity: 0;
+//     transition: opacity 0.4s ease;
+// }
+
+// .grid-item:hover::before {
+//     opacity: 1;
+// }
+
+// .grid-item::after {
+//     content: "さらに詳しく";
+//     position: absolute;
+//     bottom: 20%;
+//     left: 50%;
+//     transform: translateX(-50%) translateY(10px);
+//     color: #fff;
+//     font-size: 2rem;
+//     font-weight: 600;
+//     opacity: 0;
+//     transition: opacity 0.4s ease, transform 0.4s ease;
+//     z-index: 1;
+// }
+
+// .grid-item:hover::after {
+//     opacity: 1;
+//     transform: translateX(-50%) translateY(0);
+// }
+
+
+
+
+.grid-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.wide {
+    grid-column: span 2;
+}
+
+.tall {
+    grid-row: span 2;
+}
+
+
+// .grid-container {
+//     display: grid;
+//     grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+//     margin: 12rem 0;
+
+//     @include max(md) {
+//         margin-top: 4rem;
+//         display: flex;
+//         flex-direction: column;
+//         gap: 4rem;
+//     }
+// }
+
+// .grid-item {
+//     position: relative;
+//     overflow: hidden;
+//     cursor: pointer;
+
+//     &:hover {
+//         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+//     }
+
+//     &:hover img {
+//         transform: scale(1.05);
+//     }
+
+//     &::before {
+//         content: "";
+//         position: absolute;
+//         inset: 0;
+//         background: rgba(255, 255, 255, 0.8);
+//         opacity: 0;
+//         transition: opacity 0.4s ease;
+//         z-index: 0;
+//     }
+
+//     &:hover::before {
+//         opacity: 1;
+//     }
+
+//     .grid-item::after {
+//     content: "さらに詳しく";
+//     position: absolute;
+//     bottom: 20%;            /* start near bottom */
+//     left: 50%;              /* center horizontally */
+//     transform: translateX(-50%) translateY(10px); /* start 10px below */
+//     color: #444;
+//     font-size: 2rem;
+//     font-weight: 600;
+//     opacity: 0;
+//     z-index: 1;
+//     transition: opacity 0.4s ease, transform 0.4s ease;
+// }
+
+// .grid-item:hover::after {
+//     opacity: 1;
+//     transform: translateX(-50%) translateY(0); /* slide up to original position */
+// }
+// }
+
+// .grid-item img,
+// .grid-container img {
+//     width: 100%;
+//     height: 100%;
+//     object-fit: cover;
+//     display: block;
+//     transition: transform 0.4s ease;
+
+//     position: relative;
+//     z-index: -1;
+// }
+
+// .wide {
+//     grid-column: span 2;
+// }
+
+// .tall {
+//     grid-row: span 2;
+// }

@@ -1,0 +1,92 @@
+// works
+
+.contact {
+    padding-top: 200px;
+    @include max (md) {
+        padding-top: 105px;
+    }
+    .inner {
+        max-width: 1080px;
+        margin: 0 auto;
+        @include max (md) {
+            // padding: 100px 4% 100px;
+            padding: 0 4%;
+        }
+    }
+    &__title {
+        font-family: 'Poppins';
+        font-weight: 500;
+        font-size: 12rem;
+        color: #246EB7;
+        text-align: center;
+        @include max (md) {
+            font-size: 6.4rem;
+        }
+    }
+    p {
+        font-size: 14px;
+        margin-top: 50px;
+        text-align: center;
+        line-height: 1.6;
+        @include max (md) {
+            margin-top: 30px;
+        }
+    }
+    .form-wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 50px 0 100px;
+
+        .form {
+            width: 90%;
+            max-width: 700px;
+
+            .input-group {
+            margin-bottom: 20px;
+            position: relative;
+            @include max(md) { 
+                margin-bottom: 15px;
+            }
+
+            input,
+            textarea {
+                width: 100%;
+                padding: 10px;
+                outline: 0;
+                border: 1px solid #333;
+                color: #333;
+                background: transparent;
+                font-size: 15px;
+                
+                 &:focus ~ label,
+                 &:valid ~ label {
+                    top: -35px;
+                    font-size: 14px;
+
+
+        }
+            }
+            label {
+                height: 100%;
+                position: absolute;
+                left: 0;
+                top: 0;
+                padding: 10px;
+                color: #333;
+                cursor: text;
+                transition: 0.2s;
+            }
+            }
+            button {
+                padding: 10px 0;
+                color: #333;
+                outline: none;
+                background: transparent;
+                border: 1px solid #333;
+                width: 100%;
+                cursor: pointer;
+            }
+        }
+        }
+}

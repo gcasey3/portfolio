@@ -1,0 +1,349 @@
+.worksItem {
+    padding-top: 200px;
+    height: 100vh;
+    // padding: 200px 0;
+    @include max (md) {
+        padding: 0 4%;
+        padding-top: 100px;
+    }
+    .inner {
+        max-width: 1080px;
+        margin: 0 auto;
+    }
+
+    .fv-wrapper {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        @include max (md) {
+            flex-direction: column;
+            gap: 50px;
+        }
+    }
+
+    .worksItem__text {
+        width: 49%;
+        @include max (md) {
+            width: 100%;
+        }
+        h2 {
+        font-family: 'Poppins';
+        font-weight: 500;
+        font-size: 6.4rem;
+        color: #246EB7;
+        letter-spacing: 0.001em;
+        @include max (md) {
+            font-size: 4.4rem;
+        }
+     }
+        span {
+            font-family: 'Noto Sans JP';
+            font-size: 2rem;
+            color: #FF8616;
+            line-height: 1.6;
+            font-weight: 500;
+            @include max (md) {
+            font-size: 1.8rem;
+        }
+        }
+        p {
+            padding-top: 42px;
+            font-family: 'Noto Sans JP';
+            font-size: $fz-small;
+            color: #333;
+            line-height: 1.6;
+        }
+    }
+    .worksItem__img {
+        width: 49%;
+        @include max (md) {
+            width: 100%;
+        }
+    }
+}
+
+
+
+        .section-info {
+            padding: 65px 0 112px 0;
+            background-color: #F7F7F7;
+            @include max (md) {
+                padding: 65px 4% 112px;
+            }
+            .inner {
+                max-width: 1080px;
+                margin: 0 auto;
+
+            .target {
+                padding-top: 80px;
+                text-align: center;
+                p {
+                    padding-top: 1rem;
+                    line-height: 1.6;
+                }
+            }
+            h3 {
+                font-family: 'Helvetica Neue', sans-serif;
+                font-size: 2rem;
+                font-weight: 500;
+                text-align: center;
+            }
+            h4 {
+                font-family: 'Noto Sans JP';
+                font-size: 2rem;
+                font-weight: 500;
+            }
+            p {
+                font-family: 'Noto Sans JP';
+                font-size: $fz-small;
+                font-weight: 400;
+            }
+
+            .persona__wrapper {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+  @include max(md) {
+    flex-direction: column;
+  }
+}
+
+.persona__image {
+  width: 200px;
+  object-fit: contain;
+}
+
+
+                                .persona__details dl {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 1rem;
+                    margin-top: 5rem;
+                    }
+
+                    .persona__details .row {
+                    display: flex;
+                    // align-items: flex-start;
+                    align-items: center;
+                    }
+
+                    .persona__details dt {
+                    width: 12rem;
+                    font-weight: bold;
+                    flex-shrink: 0;
+                    font-size: 1.6rem;
+                    &:last-of-type {
+                        line-height: 1.6;
+                    }
+                    @include max(md) {
+                        width: 10rem;
+                    }
+                    }
+
+                    .persona__details dd {
+                    margin: 0;
+                    flex: 1;
+                    font-size: 1.6rem;
+                    line-height: 1.6;
+                    }
+            }
+        }
+
+        .section-details {
+            padding: 95px 0;
+            @include max (md) {
+                padding: 95px 4%;
+            }
+            .inner {
+                max-width: 1080px;
+                margin: 0 auto;
+
+                .label__wrapper {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 6rem;
+
+                    .feature-strip {
+                        display: flex;
+                        align-items: flex-end;
+                        @include max (md) {
+                            flex-direction: column;
+                            align-items: center;
+                            gap: 2rem;
+                        }
+                        .info {
+                            width: 30%;
+                            @include max (md) {
+                                width: 100%;
+                                text-align: left;
+                            }
+                            span {
+                                display: inline-block;
+                                padding-bottom: .5rem;
+                            }
+                        }
+
+                        .img__wrap {
+                            width: 70%;
+                            @include max (md) {
+                                width: 100%;
+                            }
+                        }
+                    }
+                }
+
+                h3 {
+                    font-family: 'Helvetica Neue', sans-serif;
+                    font-size: 2rem;
+                    font-weight: 500;
+                    text-align: center;
+                }
+
+                span {
+                    font-family: 'Noto Sans JP';
+                    font-size: 1.8rem;
+                    color: #FF8616;
+                    font-weight: 500;
+                    @include max (md) {
+                        font-size: 1.4rem;
+                    }
+                }
+                h4 {
+                    font-family: 'Helvetica Neue', sans-serif;
+                    font-size: 2.4rem;
+                    color: #246EB7;
+                    font-weight: 500;
+                    @include max (md) {
+                        font-size: 1.8rem;
+                    }
+                }
+
+                .howto-wrapper {
+                    padding-top: 10rem;
+                    h3 {
+                        font-family: 'Helvetica Neue', sans-serif;
+                        font-size: 2rem;
+                        font-weight: 500;
+                        text-align: center;
+                    }
+                    .img__wrapper {
+                        display: flex;
+                        flex-direction: column;
+                        max-width: 736px;
+                        margin: 0 auto;
+                        gap: 8rem;
+                        padding-top: 80px;
+                    }
+                }
+            }
+        }
+
+
+        // /* Key Offerings / Feature Strips */
+        // .feature-strips-section {
+        //     padding: 40px 0;
+        //     background-color: #fff; /* White background for this section */
+        // }
+
+        // .feature-strip {
+        //     display: flex;
+        //     align-items: center;
+        //     justify-content: space-between; /* Space out text and image */
+        //     padding: 40px 10%; /* Left/Right padding for the strips */
+        //     margin-bottom: 20px; /* Space between strips */
+        //     border-radius: 8px; /* Slightly rounded corners matching the image */
+        //     box-shadow: 0 4px 10px rgba(0,0,0,0.05); /* Subtle shadow for depth */
+        // }
+
+        // .feature-strip:last-child {
+        //     margin-bottom: 0; /* No margin after the last strip */
+        // }
+
+        // .feature-strip-content {
+        //     flex: 1; /* Takes available space */
+        //     padding-right: 40px; /* Space between text and image */
+        // }
+
+        // .feature-strip-content h3 {
+        //     font-size: 1.8em;
+        //     margin-top: 0;
+        //     margin-bottom: 15px;
+        //     font-weight: 700;
+        // }
+
+        // .feature-strip-content p {
+        //     font-size: 1em;
+        //     line-height: 1.7;
+        //     color: #666;
+        // }
+
+        // .feature-strip-image {
+        //     width: 40%; /* Adjust image width in the strip */
+        //     min-width: 300px; /* Minimum width to prevent shrinking too much */
+        //     display: flex;
+        //     justify-content: center;
+        //     align-items: center;
+        // }
+
+        // .feature-strip-image img {
+        //     max-width: 100%;
+        //     height: auto;
+        //     border-radius: 4px; /* Slight border-radius for strip images */
+        // }
+
+        // /* Specific colors for each strip as seen in the design */
+        // .feature-strip.chocolate-chip {
+        //     background-color: #FFF8E1; /* Light yellow */
+        // }
+        // .feature-strip.chocolate-chip h3 {
+        //     color: #E65100; /* Darker orange for heading */
+        // }
+
+        // .feature-strip.smoothie {
+        //     background-color: #E8F5E9; /* Light green */
+        // }
+        // .feature-strip.smoothie h3 {
+        //     color: #388E3C; /* Darker green for heading */
+        // }
+
+        // .feature-strip.lifestyle {
+        //     background-color: #FBE9E7; /* Light brown/peach */
+        // }
+        // .feature-strip.lifestyle h3 {
+        //     color: #BF360C; /* Darker brown/red for heading */
+        // }
+
+        // /* Process Section - Circular diagram */
+        // .process-section, .outcomes-section {
+        //     text-align: center;
+        //     padding: 80px 0;
+        //     background-color: #f8f8f8; /* Matches body background */
+        // }
+
+        // .process-section h2, .outcomes-section h2 {
+        //     font-size: 2em;
+        //     color: #333;
+        //     margin-bottom: 50px;
+        // }
+
+        // .process-diagram-wrapper, .outcomes-diagram-wrapper {
+        //     display: flex;
+        //     justify-content: center;
+        //     align-items: center;
+        //     /* Assume the diagram images are large and handle their own layout */
+        // }
+
+        // .process-diagram-wrapper img, .outcomes-diagram-wrapper img {
+        //     max-width: 80%; /* Adjust to keep the diagram within reasonable bounds */
+        //     height: auto;
+        // }
+
+        // /* Adjustments for Japanese text as seen in your image */
+        // .japanese-text {
+        //     font-weight: 400; /* Standard weight */
+        //     font-size: 1em; /* Adjust as needed */
+        //     line-height: 1.8;
+        //     color: #555;
+        // }

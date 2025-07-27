@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width = device-width, initial-scale=1, user-scalable=yes"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vegibox</title>
+    <meta
+      name="description"
+      content="Vegiboxはオンラインヴィーガンお弁当サービス"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/common.css" />
+    <link rel="stylesheet" href="./assets/css/queries.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <a href="#"
+          ><img
+            class="logo"
+            src="./assets/images/vb_logo.png"
+            alt="Vegibox logo"
+        /></a>
+        <nav class="main-nav">
+          <ul class="main-nav-list">
+            <li>
+              <a class="main-nav-link" href="./about.html">Vegiboxについて</a>
+            </li>
+            <li>
+              <a class="main-nav-link" href="./menu.html">お弁当を探す</a>
+            </li>
+            <li>
+              <a class="main-nav-link nav-cta" href="./menu.html">注文する</a>
+            </li>
+          </ul>
+        </nav>
+        <button class="btn-mobile-nav">
+          <ion-icon class="icon-mobile-nav" name="menu-outline"></ion-icon>
+          <ion-icon class="icon-mobile-nav" name="close-outline"></ion-icon>
+        </button>
+      </header>
+
+      <main class="main">
+        <section class="section-top">
+          <div class="section-top__image">
+            <div class="section-top__image-message">
+              <h1>
+                グリーンの<span>「おいしい」を</span>
+                <br />さがそう。地球に優しい <br /><span>Vegibox</span>で。
+              </h1>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-about">
+          <h2>About</h2>
+          <p class="section-about__line-message">
+            簡単にアクセスできてますか？ <br />ヘルシーで植物ベースの食事に。
+          </p>
+          <ul>
+            <li>
+              <img
+                src="assets/images/deliveryservice.png"
+                alt="お弁当のデリバリー"
+              />
+              <h3><span>・</span>お弁当のデリバリー</h3>
+            </li>
+            <li>
+              <img src="assets/images/ecofriendly.png" alt="環境に優しい素材" />
+              <h3><span>・</span>環境に優しい素材</h3>
+            </li>
+            <li>
+              <img
+                src="assets/images/reciperesources.png"
+                alt="レシピやリソース"
+              />
+              <h3><span>・</span>レシピやリソース</h3>
+            </li>
+          </ul>
+          <a class="btn section-about__btn" href="about.html">さらに詳しく</a>
+        </section>
+
+        <section class="section-menu">
+          <h2>どんなお弁当があるのか？</h2>
+          <ul>
+            <li>
+              <img
+                class="section-menu__item-picture"
+                src="assets/images/ricebento.jpg"
+                alt="お米のお弁当"
+              />
+              <h3 class="section-menu__item-title">お米のお弁当</h3>
+              <p class="section-menu__item-description">
+                様々な玄米ベースのお弁当です。カラフルな盛り付けで、初めての方におすすめです！
+              </p>
+            </li>
+            <li>
+              <img
+                class="section-menu__item-picture"
+                src="assets/images/noodlebento.jpg"
+                alt="麺を使った料理"
+              />
+              <h3 class="section-menu__item-title">麺を使った料理</h3>
+              <p class="section-menu__item-description">
+                3種類の麺から選べます。スパゲティ、蕎麦うどんのお弁当です。
+              </p>
+            </li>
+            <li>
+              <img
+                class="section-menu__item-picture"
+                src="assets/images/saladbento.jpg"
+                alt="野菜サラダお弁当"
+              />
+              <h3 class="section-menu__item-title">野菜サラダお弁当</h3>
+              <p class="section-menu__item-description">
+                野菜豊富、健康維持したいかた、サラダが好きな方また軽いお食事希望な方におすすめです！
+              </p>
+            </li>
+          </ul>
+          <a class="btn section-menu__btn" href="menu.html">お弁当を選ぶ</a>
+        </section>
+
+        <section class="section-order">
+          <h2>ご注文の流れ</h2>
+          <ol>
+            <li class="onetwothree">
+              <h3 class="section-order__item-description">お弁当を探す</h3>
+              <img
+                class="section-order__item-picture"
+                src="assets/images/order_illust.png"
+                alt="レジ袋アイコン"
+              />
+            </li>
+            <li class="onetwothree">
+              <h3 class="section-order__item-description">注文・支払い</h3>
+              <img
+                class="section-order__item-picture"
+                src="assets/images/pay_illust.png"
+                alt="決済アイコン"
+              />
+            </li>
+            <li class="onetwothree">
+              <h3 class="section-order__item-description">お届け</h3>
+              <img
+                class="section-order__item-picture"
+                src="assets/images/delivery_illust.png"
+                alt="お届けアイコン"
+              />
+            </li>
+          </ol>
+          <div class="section-order__details">
+            <ul>
+              <li>※ご注文を承ってからすぐお届けに伺いします。</li>
+              <li>
+                <br />※お支払いは、クレジットカード、オンライン決済、現金払い、PayPalなどが使えます。
+              </li>
+              <li><br />※お届けの日時、時間指定も承ります。</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- SECTION VOICE -->
+
+        <section class="section-voice">
+          <h2>お客様の声</h2>
+          <div class="section-voice-content-wrapper">
+            <div class="slider_parent">
+              <ul>
+                <li class="voice-candidate">
+                  <img
+                    src="./assets/images/kana.png"
+                    alt="Photo of a woman named Kana"
+                  />
+                </li>
+                <li class="section-voice__name">KANA</li>
+                <li class="section-voice__job">ヨガインストラクター</li>
+                <li class="section-voice__item-description">
+                  はじめてVegiBox利用、ポケボールを注文しまた。量は少し心配でしたが、かなり大きいサイズでした。野菜が新鮮でおいしかったです。また注文したいと思います！
+                </li>
+              </ul>
+            </div>
+
+            <div class="slider_parent">
+              <ul>
+                <li class="voice-candidate">
+                  <img
+                    src="./assets/images/ryuhei.png"
+                    alt="Photo of a Man named Ryuhei"
+                  />
+                </li>
+                <li class="section-voice__name">りゅうヘイ</li>
+                <li class="section-voice__job">会社員</li>
+                <li class="section-voice__item-description">
+                  仕事が忙しくて、なかなか料理する時間がない。Vegiboxを見つけたら豊富なメニューを揃えててすぐ注文してみました。値段が安くて美味しいと思いました！
+                </li>
+              </ul>
+            </div>
+
+            <div class="slider_parent">
+              <ul>
+                <li class="voice-candidate">
+                  <img
+                    src="./assets/images/risako.png"
+                    alt="Photo of a woman named Risako"
+                  />
+                </li>
+                <li class="section-voice__name">りさ子</li>
+                <li class="section-voice__job">会社員</li>
+                <li class="section-voice__item-description">
+                  日本はまだヴェーガン食の選択肢が少ないと思います。Vegiboxを知ってよかったです。野菜カレー美味しかったです。また注文したいと思います。
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <div class="container grid grid-footer">
+        <div class="footer-logo-space">
+          <a href="#"
+            ><img class="logo" src="assets/images/vb_logo.png" alt="Vegibox"
+          /></a>
+        </div>
+        <div>
+          <ul class="footer-nav">
+            <li>
+              <a class="footer-link" href="about.html">Vegiboxについて</a>
+            </li>
+            <li><a class="footer-link" href="menu.html">お弁当を探す</a></li>
+            <li><a class="footer-link" href="about.html">よくある質問</a></li>
+          </ul>
+        </div>
+        <div>
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="contact.html">お問い合せ</a></li>
+            <li><a class="footer-link" href="">利用規約</a></li>
+            <li><a class="footer-link" href="">プライバシーポリシー</a></li>
+          </ul>
+        </div>
+        <div class="footer__sns_links">
+          <ul>
+            <li>
+              <a href="https://www.instagram.com/masaocooks"
+                ><ion-icon name="logo-instagram" class="sns-icon"></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a href="https://twitter.com/souljagrant91"
+                ><ion-icon name="logo-facebook" class="sns-icon"></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/gcasey91"
+                ><ion-icon name="logo-twitter" class="sns-icon"></ion-icon
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <small class="footer__copyright"><span>&copy;2023 Vegibox</span></small>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

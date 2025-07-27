@@ -1,0 +1,72 @@
+.blog {
+  padding-top: 200px;
+
+  @include max(md) {
+    padding-top: 105px;
+  }
+
+  .inner {
+    max-width: 1080px;
+    margin: 0 auto;
+
+    @include max(md) {
+      padding: 0 4%;
+    }
+  }
+
+  &__title {
+    font-family: 'Poppins';
+    font-weight: 500;
+    font-size: 12rem;
+    color: #246EB7;
+    text-align: center;
+
+    @include max(md) {
+      font-size: 6.4rem;
+    }
+  }
+
+  &__wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin: 74px 0 47px 0;
+
+    @include max(md) {
+      flex-direction: column;
+      gap: 60px;
+    }
+  }
+
+  &__item {
+    width: 32%;
+
+    @include max(md) {
+      width: 100%;
+    }
+
+    a {
+      display: inline-block;
+    }
+
+    img {
+      border-radius: 10px;
+    }
+
+    h4 {
+      font-size: $fz-small;
+      font-family: 'YuGothic';
+      color: #1a1a1a;
+      padding-bottom: 12px;
+      font-weight: 600;
+    }
+
+    p {
+      font-size: $fz-small;
+      font-family: 'YuGothic';
+      color: #1a1a1a;
+      margin: 0; // prevent extra space
+    }
+  }
+}

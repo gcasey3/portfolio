@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <meta charset="UTF-8">
+    <title>Takao Workation</title>
+    <meta name="description" content="高尾でワーケーションできる施設のサイト">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <!-- slick slider -->
+    <link rel="stylesheet" href="slick-1.8.1/slick/slick.css">
+    <link rel="stylesheet" href="slick-1.8.1/slick/slick-theme.css">
+    <!-- slick slider -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body class="body-loading">
+      <!-- loading view -->
+    <div id="loading">
+        <div class="dot">
+            <span class="dot__item"></span>
+            <span class="dot__item"></span>
+            <span class="dot__item"></span>
+            <p class="dot__shadow"></p>
+            <p class="dot__shadow"></p>
+            <p class="dot__shadow"></p>
+        </div>
+    </div>
+
+    <div class="container">
+        <header class="siteHeader">
+            <div class="inner">
+                <h1 id="logo" class="logo"><a href="./index.html"><img src="./assets/images/logo.svg" alt="logo"></a></h1>
+                <nav id="globalNav" class="globalNav">
+                    <ul class="globalNav_list">
+                        <li class="globalNav_item"><a href="./index.html">Home<span>ホーム</span></a></li>
+                        <li class="globalNav_item"><a href="./workspace.html">Workspace<span>ワークスペース</span></a></li>
+                        <li class="globalNav_item"><a href="./interview.html">Interview<span>インタビュー</span></a></li>
+                        <li class="globalNav_item"><a href="./contact.html">Contact<span>お問い合わせ</span></a></li>
+                    </ul>
+                </nav>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </header>
+    <main>
+                <header id="header">
+                    <div id="video-area">
+                        <video id="video" poster="./assets/images/mainvisual.jpg" playsinline muted autoplay loop>
+                        <source src="./assets/video/twintrov2.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </header>
+                
+                <nav id="pageNav" class="pageNav">
+                    <ul>
+                        <li><a href="#second">働ける場所</a></li>
+                        <li><a href="#third">体験者の声</a></li>
+                        <li><a href="#fourth">高尾を選ぶ理由</a></li>
+                        <li><a href="#fifth">アクセス</a></li>
+                        <li><a href="#sixth">よくある質問</a></li>
+                    </ul>
+                </nav>
+
+            <section id="first" class="first fadeInBottom" >
+                <h2>高尾はどんなところ？<br><span>たかおについて</span></h2>
+                    <div class="inner flex">
+                                <div class="inner_concept">
+                                <!-- <img class="icon" src="./assets/images/top_latern.svg" alt="lantern"> -->
+                                <img class="icon" src="./assets/images/icon.svg" alt="logo">
+                                <p class="catchcopy">美しい自然と都心から
+                                    <br>わずか <span>1時間</span>
+                                    <br>理想のワークライフバランスは
+                                    <br>ここで。</p>
+                            </div>
+                                <img src="./assets/images/toptakaomap.svg" alt="mapoftakao">
+                    </div>   
+                            <div class="inner flex fade">
+                            <ul>
+                                <li>
+                                    <h3>豊かな自然</h3>
+                                    <p>高尾は美しい自然に囲まれ、仕事とリラックスを融合できる絶好の場所です。ハイキングやアウトドア活動も充実。</p>
+                                </li>
+                                <li>
+                                    <h3>働きやすさ</h3>
+                                    <p>都心への通勤不要。カフェやシェアオフィスが充実し、快適な
+                                        ワーキング環境が整っています。</p>
+                                </li>
+                                <li>
+                                    <h3>利便性</h3>
+                                    <p>都心から1時間弱でアクセス可能。
+                                        仕事とリフレッシュを両立させる
+                                        理想の場所。</p>
+                                </li>
+                            </ul>
+                            </div> 
+                            <figure>
+                                <img class="first__inner__bg" src="./assets/images/bgmountains.png" alt="mountains">
+                            </figure>
+            </section>
+
+            <section id="second" class="second fadeInBottom">
+                <h2>働ける場所<br><span>ワークスペース</span></h2>
+                <div class="inner">
+                    <div class="box">
+                        <p><span>快適な仕事環境を探す。</span><br>
+                        ワークスペースや施設の詳細はこちら。</p>
+                    </div>
+
+                     <div class="boxContainer">
+                    <ul class="slide">
+                        <li><ul class="box--one">
+                            <li class="box--one--image"><img src="./assets/images/takao599.jpg" alt="Takao599" width="2048" height="1365"></li>
+                            <li class="box--one--child"><h4>高尾 599</h4></li>
+                            <li>
+                                <div class="box--one__tag">
+                                    <ul>
+                                        <li><span>展示会</span></li>
+                                        <li><span>カフェ</span></li>
+                                        <li><span>美術館</span></li>
+                                        <li><span>景色</span></li>
+                                        <li><span>休憩</span></li>
+                                    </ul>
+                                </div>
+                            </li>
+                            </ul>
+                        </li>
+                        
+                        <li><ul class="box--one">
+                            <li class="box--one--image"><img src="./assets/images/takaobasecampb.jpg" alt="TakaoBasement"></li>
+                            <li class="box--one--child"><h4>Takao Basecamp</h4></li>
+                            <li>
+                                <div class="box--one__tag">
+                                    <ul>
+                                        <li><span>飲食</span></li>
+                                        <li><span>宿泊</span></li>
+                                        <li><span>電話ok</span></li>
+                                        <li><span>スペース</span></li>
+                                        <li><span>イベント</span></li>
+                                    </ul>
+                                </div>
+                        </li></ul>
+                        <li>
+                            <ul class="box--one">
+                                <li class="box--one--image"><img src="./assets/images/takaocoffeeb.jpg" alt="Takao Coffee"></li>
+                                <li class="box--one--child"><h4>Takao Coffee</h4></li>
+                                <li>
+                                    <div class="box--one__tag">
+                                        <ul>
+                                            <li><span>飲食</span></li>
+                                            <li><span>宿泊</span></li>
+                                            <li><span>電話ok</span></li>
+                                            <li><span>スペース</span></li>
+                                            <li><span>イベント</span></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <ul class="box--one">
+                                <li class="box--one--image"><img src="./assets/images/takaoneb.jpg" alt="Takaone"></li>
+                                <li class="box--one--child"><h4>Takaone</h4></li>
+                                <li>
+                                    <div class="box--one__tag">
+                                        <ul>
+                                            <li><span>飲食</span></li>
+                                            <li><span>宿泊</span></li>
+                                            <li><span>電話ok</span></li>
+                                            <li><span>スペース</span></li>
+                                            <li><span>イベント</span></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <ul class="box--one">
+                                <li class="box--one--image"><img src="./assets/images/tmhb.jpg" alt="TakaoBasement"></li>
+                                <li class="box--one--child"><h4>Takaoマウンテンハウス</h4></li>
+                                <li>
+                                    <div class="box--one__tag">
+                                        <ul>
+                                            <li><span>飲食</span></li>
+                                            <li><span>宿泊</span></li>
+                                            <li><span>電話ok</span></li>
+                                            <li><span>スペース</span></li>
+                                            <li><span>イベント</span></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                    </div>
+                        
+                </div>
+                <a href="./workspace.html" class="btn">もっと探す</a>
+            </section>
+                
+            <section id="third" class="third fadeInBottom">
+                <h2>インタビュー<br><span>体験者の声</span></h2>
+                <div class="inner flex">
+                        <div class="interview_ryota">
+                            <img src="./assets/images/topryota.jpg" alt="takada ryota">
+                            <h4>高田亮太</h4>
+                            <p>仕事 / エンジニア</p>
+                            <p>ハイキングの仲間が増えて、高尾コミュニティの繋がりを強く感じています。色々なイベントが
+                            あり、仕事のモチベーションが上がりました。</p>
+                            <a class="btn" href="./interview.html">続きを読む</a>
+                        </div>
+                        <div class="interview_takumi">
+                            <img src="./assets/images/toptakumi.jpg" alt="miura takumi">
+                            <h4>三浦巧</h4>
+                            <p>仕事 / WEBデザイナー</p>
+                            <p>仕事がより充実して、良いワークバランスが取れるようになりました。仕事がしやすく、美味しいコーヒーとケーキもあります。</p>
+                            <a class="btn" href="./takumi.html">続きを読む</a>
+                        </div>
+                </div>
+            </section>
+
+            <section id="fourth" class="fourth fadeInBottom">
+                <h2>高尾を選ぶ理由<br><span>魅力のポイント</span></h2>
+                <div class="inner">
+                    <div class="inner flex container">
+                        <figure class="imageBox">
+                            <img src="./assets/images/topnature.jpg" alt="nature">
+                        </figure>
+                        <div class="imageDescription">
+                            <h3>身近な自然</h3>
+                            <p>ハイキングコースが多くあり、およそ90分で 高尾山の頂上まで行けます。仕事の合間やリフレッシュしたいときに豊かな自然を楽しめます。</p>
+                            <img src="assets/images/top_nature.svg" alt="nature animation">
+                        </div>
+                    </div>
+                    <div class="inner flex container flex-reverse">
+                        <div class="imageDescription bg--onsen">
+                            <h3>温泉で心と体を癒す</h3>
+                            <p>京王線、高尾山口駅前すぐ。<br>温泉で心と体をリフレッシュ、仕事の効率もアップ！</p>
+                            <span><img src="assets/images/top_onsen.svg" alt="onsen animation"></span>
+                        </div>
+                        <figure class="imageBox">
+                            <img src="./assets/images/toponsen2.jpg" alt="nature">
+                        </figure>
+                    </div>
+                    <div class="inner flex container">
+                        <figure class="imageBox">
+                            <img src="./assets/images/topwalking.jpg" alt="couple walking">
+                        </figure>
+                        <div class="imageDescription bg--couple">
+                            <h3>街歩きを楽しむ</h3>
+                            <p>高尾山周辺で街歩き。歴史とショッピングを楽しみながら、エネルギーをチャージ。</p>
+                            <img src="./assets/images/top_couplewalking.svg" alt="couple walking animation">
+                        </div>
+                    </div>
+                    <h4>グルメ<br><span class="fourthSubtitle">高尾で食べたい美味しいもの</span></h4>
+                    <div class="flex-container">
+                        <div class="imageBox_two">
+                            <img src="./assets/images/topsoba.jpg" alt="japanese soba">
+                            <h5>高橋家</h5>
+                            <p>高尾山一番人気のとろろ蕎麦屋</p>
+                            <hr>
+                            <p><span>#そば #定食 #和食</span></p>
+                        </div>
+                        <div class="imageBox_two">
+                            <img src="./assets/images/takaosumika.jpg" alt="japanese dumpling">
+                            <h5>高尾山スミカ</h5>
+                            <p>味噌味団子</p>
+                            <hr>
+                            <p><span>#団子</span></p>
+                        </div>
+                        <div class="imageBox_two">
+                            <img src="./assets/images/tenguyaki2.jpg" alt="japanese pancake">
+                            <h5>高尾天狗屋</h5>
+                            <p>黒あんたっぷりの天狗焼き</p>
+                            <hr>
+                            <p><span>#黒豆あんこ #食べ歩き</span></p>
+                        </div>
+                    </div>
+                </div>
+                <figure>
+                    <img class="fourth__inner__bg" src="./assets/images/bgmountains.png" alt="mountains">
+                </figure>
+            </section>
+
+            <section id="fifth" class="fifth fadeInBottom">
+                <h2>アクセス<br><span></span></h2>
+                <div class="inner">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3242.814484699953!2d139.26744907607323!3d35.63229967260312!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60191958a446c2a5%3A0x87a4b329f08d8f06!2z6auY5bC-5bGx5Y-j6aeF!5e0!3m2!1sja!2sjp!4v1707219101471!5m2!1sja!2sjp"
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <figure>
+                        <img class="accessmap" src="./assets/images/accessmap.jpg" alt="access map">
+                    </figure>
+                </div>
+            </section>
+
+            <section id="sixth" class="sixth fadeInBottom">
+                <h2>よくある質問<br><span>FAQ</span></h2>
+                <div class="inner">
+                    <div class="faq">
+                        <dl>
+                            <dt>Q. ワーケーションとは何ですか？</dt>
+                            <dd>A. ワーケーションとは自然に恵まれた環境で仕事をするユニークな体験です。</dd>
+                            <dt>Q. なぜ高尾を考えるべきですか？</dt>
+                            <dd>A. 高尾山の新鮮な空気を吸いながらリモートワークとバケーションを同時に体験できます。</dd>
+                            <dt>Q. オフィス設備はありますか？</dt>
+                            <dd>A. はい、モニター、HDMI、テーブルスペースなどをしっかり揃えています。</dd>
+                            <dt>Q. 宿泊も可能ですか？</dt>
+                            <dd>A. はい、Takao BasecampやTakaoneは宿泊できます。詳細はワークスペースページをご覧になってください。</dd>
+                            <dt>Q. 何人まで利用できますか？</dt>
+                            <dd>A. 場所によりますが、10人まで最大です。</dd>
+                        </dl>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="seventh" class="seventh fadeInBottom">
+                <h2>お問い合わせ<span>Contact</span></h2>
+                <div class="contact">
+                <p class="inquiry_statement">ご相談などTakao Workationの質問はお気軽にお問い合わせください。</p>
+                <a class="contact_button" href="./contact.html">お問い合わせする</a>
+                </div>
+            </section>
+            
+            <footer class="contact inner">
+                <div class="contact_parent">
+                    <div class="contact_child">
+                        <img src="./assets/images/logo.svg" alt="logo">
+                    </div>
+                    <div class="contact_child">
+                        <ul>
+                            <li><a href="https://www.youtube.com/"><img src="./assets/images/youtube.svg" alt="youtube"></a></li>
+                            <li><a href="https://www.instagram.com/"><img src="./assets/images/instagram.svg" alt="instagram"></a></li>
+                            <li><a href="https://www.facebook.com/"><img src="./assets/images/facebook.svg" alt="facebook"></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </footer>
+        </main>
+    </div>
+    <footer class="siteFooter"> 
+        <p><small>&copy; 2024 Takao Workation</small></p>
+        <!-- <a href="#" class="pagetop">Top</a> -->
+        <p id="page-top"><a href="#"><img src="./assets/images/pagetop.svg" alt=""></a></p>
+    </footer>
+    <!-- slick -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <!-- slick -->
+    <script src="assets/js/main.js"></script>
+</body>     
+            
+</html>

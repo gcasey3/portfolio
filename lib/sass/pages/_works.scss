@@ -1,0 +1,35 @@
+// works
+
+.works {
+    padding-top: 200px;
+    @include max (md) {
+        padding-top: 105px;
+    }
+    .inner {
+        max-width: 1080px;
+        margin: 0 auto;
+        @include max (md) {
+            // padding: 100px 4% 100px;
+            padding: 0 4%;
+        }
+    }
+    &__label {
+            display: inline-block;
+            font-family: 'Noto Sans JP';
+            font-weight: 600;
+            font-size: 2rem;
+            color: #FF8616;
+            @include max (md) {
+            font-size: 1rem;
+        }
+        }
+    &__title {
+        font-family: 'Poppins';
+        font-weight: 500;
+        font-size: 12rem;
+        color: #246EB7;
+        @include max (md) {
+            font-size: 6.4rem;
+        }
+    }
+}

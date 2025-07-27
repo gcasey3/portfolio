@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width = device-width, initial-scale=1, user-scalable=yes"
+    />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>お問い合せ</title>
+    <meta name="description" content="VegiBoxに関するお問い合せ" />
+    <link rel="stylesheet" href="./assets/css/common.css" />
+    <link rel="stylesheet" href="./assets/css/contact.css" />
+    <link rel="stylesheet" href="./assets/css/queries.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="./index.html"
+        ><img class="logo" src="./assets/images/vb_logo.png" alt="Vegibox logo"
+      /></a>
+      <nav class="main-nav">
+        <ul class="main-nav-list">
+          <li>
+            <a href="./about.html" class="main-nav-link nav-link-1"
+              >Vegiboxについて</a
+            >
+          </li>
+          <li>
+            <a href="./menu.html" class="main-nav-link nav-link-2"
+              >お弁当を探す</a
+            >
+          </li>
+          <li>
+            <a href="./menu.html" class="main-nav-link nav-cta">注文する</a>
+          </li>
+        </ul>
+        <button class="btn-mobile-nav">
+          <ion-icon class="icon-mobile-nav" name="menu-outline"></ion-icon>
+          <ion-icon class="icon-mobile-nav" name="close-outline"></ion-icon>
+        </button>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="section-top">
+        <div class="section-top__image">
+          <div class="section-top__image-filter">
+            <h1>Contact</h1>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-contact">
+        <h2>お問い合わせ</h2>
+        <form class="contactform" method="post" action="#">
+          <div>
+            <div class="namebox form-item">
+              <label class="labelsize" for="name"
+                >お名前 <span>必須</span></label
+              >
+              <input
+                class="textbox"
+                type="text"
+                name="name"
+                value=""
+                placeholder="山田　太郎"
+              />
+            </div>
+            <div class="furiganabox form-item">
+              <label class="labelsize" for="furigana">ふりがな</label>
+              <input
+                class="textbox"
+                type="text"
+                name="ふりがな"
+                value=""
+                placeholder="ふりがな"
+              />
+            </div>
+            <div class="mailbox form-item">
+              <label class="labelsize" for="email"
+                >メールアドレス <span>必須</span></label
+              >
+              <input
+                class="textbox"
+                type="text"
+                name="email"
+                value=""
+                placeholder="address@mail"
+              />
+            </div>
+            <div class="messagebox form-item">
+              <label class="labelsize" for="message"
+                >お問い合わせ内 <span>必須</span></label
+              >
+              <textarea
+                class="textbox"
+                name="message"
+                id="message"
+                cols="30"
+                rows="10"
+                placeholder="お問い合せ内容を入力してください。"
+              ></textarea>
+            </div>
+            <a href="#" class="btn sendbutton">送信</a>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container grid grid-footer">
+        <div class="footer-logo-space">
+          <a href="index.html"
+            ><img
+              class="footer_logo"
+              src="assets/images/vb_logo.png"
+              alt="Vegibox"
+          /></a>
+        </div>
+        <div>
+          <ul class="footer-nav">
+            <li>
+              <a class="footer-link" href="about.html">Vegiboxについて</a>
+            </li>
+            <li><a class="footer-link" href="menu.html">お弁当を探す</a></li>
+            <li><a class="footer-link" href="about.html">よくある質問</a></li>
+          </ul>
+        </div>
+        <div>
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="contact.html">お問い合せ</a></li>
+            <li><a class="footer-link" href="">利用規約</a></li>
+            <li><a class="footer-link" href="">プライバシーポリシー</a></li>
+          </ul>
+        </div>
+        <div class="footer__sns_links">
+          <ul>
+            <li>
+              <a href="https://www.instagram.com/masaocooks"
+                ><ion-icon name="logo-instagram" class="sns-icon"></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a href="https://twitter.com/souljagrant91"
+                ><ion-icon name="logo-facebook" class="sns-icon"></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/gcasey91"
+                ><ion-icon name="logo-twitter" class="sns-icon"></ion-icon
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <small class="footer__copyright"><span>&copy;2023 Vegibox</span></small>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="slick.min.js"></script>
+  </body>
+</html>

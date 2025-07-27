@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <title>お弁当を探す</title>
+    <meta name="description" content="Vegiboxのメニュー一覧" />
+    <link rel="stylesheet" href="./assets/css/common.css" />
+    <link rel="stylesheet" href="./assets/css/menu.css" />
+    <link rel="stylesheet" href="./assets/css/menu-queries.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <a href="./index.html"
+          ><img
+            class="logo"
+            src="./assets/images/vb_logo.png"
+            alt="Vegibox logo"
+        /></a>
+        <nav class="main-nav">
+          <ul class="main-nav-list">
+            <li>
+              <a class="main-nav-link" href="./about.html">Vegiboxについて</a>
+            </li>
+            <li>
+              <a class="main-nav-link" href="./menu.html">お弁当を探す</a>
+            </li>
+            <li>
+              <a class="main-nav-link nav-cta" href="./menu.html">注文する</a>
+            </li>
+          </ul>
+        </nav>
+        <button class="btn-mobile-nav">
+          <ion-icon class="icon-mobile-nav" name="menu-outline"></ion-icon>
+          <ion-icon class="icon-mobile-nav" name="close-outline"></ion-icon>
+        </button>
+      </header>
+
+      <main class="main">
+        <section class="section-top">
+          <div class="section-top__image menu">
+            <div class="section-top__image-message">
+              <div>
+                <p>あなたに<span>ぴったり</span>の <br />お弁当を探そう。</p>
+                <h1>Choice</h1>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section__menu">
+          <h2><span class="title">お弁当を選ぶ</span></h2>
+          <div class="section__menu-ricebento">
+            <div class="ricetext">
+              <h3><span class="number">1</span><br />お米のお弁当</h3>
+              <p class="title-description">
+                様々な玄米ベースのお弁当です。カラフルな
+                <br class="space" />盛り付けで初めての方におすすめです！
+              </p>
+            </div>
+            <div class="ricephoto">
+              <img
+                src="assets/images/ricebento.png"
+                alt="炊飯器からご飯を取る"
+              />
+            </div>
+          </div>
+
+          <div class="section__rice-bento">
+            <ul>
+              <li>
+                <img src="assets/images/pokibowl.png" alt="ポキボウル" />
+                <h4>ポキボウル</h4>
+                <p>¥1200（税込）</p>
+                <p class="description">
+                  玄米、厚揚げ、枝豆、アボカド、玉ねぎ、赤キャベツ、にんじん、きゅうり、ごま、醤油、酢、チリペースト。
+                </p>
+                <a class="section__ricebento-btn" href="menu.html">購入</a>
+              </li>
+              <li>
+                <img src="assets/images/nasubowl.png" alt="茄子の甘辛丼" />
+                <h4>茄子の甘辛丼</h4>
+                <p>¥900（税込）</p>
+                <p class="description">
+                  玄米、茄子、大葉、生姜、塩、ごま、片栗粉、オリーブオイル、みりん、醤油。
+                </p>
+                <a class="section__ricebento-btn" href="menu.html">購入</a>
+              </li>
+              <li>
+                <img src="assets/images/yasaicurry.png" alt="野菜カレー" />
+                <h4>野菜カレー</h4>
+                <p>¥1100（税込）</p>
+                <p class="description">
+                  白米、にんじん、茄子、アスパラガス、じゃがいも、パプリカ、玉ねぎ、エリンギ、カレー粉。
+                </p>
+                <a class="section__ricebento-btn" href="menu.html">購入</a>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="section__noodlebento-content">
+          <div class="section__noodlebento-allcontent">
+            <div class="section__noodle-bento section__noodle-bento_b">
+              <div class="noodlephoto">
+                <img
+                  src="assets/images/noodlebento.png"
+                  alt="野菜サラダお弁当"
+                />
+              </div>
+              <div class="noodletext">
+                <h3><span class="number">2</span><br />麺を使った料理</h3>
+                <p class="title-description">
+                  3種類の麺から選べます。<br />スパゲティ、蕎麦、うどんのお弁当です。
+                </p>
+              </div>
+            </div>
+
+            <div class="section__noodle-bento">
+              <ul>
+                <li>
+                  <img
+                    src="assets/images/creamypasta.png"
+                    alt="クリーミーパスタ"
+                  />
+                  <h4>クリーミーパスタ</h4>
+                  <p>¥1200（税込）</p>
+                  <p class="description">
+                    スパゲッティー、厚揚げ、アスパラガス、オリーブオイル、豆乳、味噌、醤油、塩、胡椒。
+                  </p>
+                  <a class="section__noodlebento-btn" href="menu.html">購入</a>
+                </li>
+                <li>
+                  <img src="assets/images/sobasalad.png" alt="そばサラダ" />
+                  <h4>蕎麦サラダ</h4>
+                  <p>¥900（税込）</p>
+                  <p class="description">
+                    蕎麦、小ネギ、パクチー、ごま、
+                    ごま油、醤油、酢、チリペッパー、メープルシロップ。
+                  </p>
+                  <a class="section__noodlebento-btn" href="menu.html">購入</a>
+                </li>
+                <li>
+                  <img src="assets/images/yasaiudon.png" alt="野菜うどん写真" />
+                  <h4>野菜うどん</h4>
+                  <p>¥1100（税込）</p>
+                  <p class="description">
+                    うどん、厚揚げ、椎茸、茄子、 チンゲン菜、昆布だし、醤油。
+                  </p>
+                  <a class="section__noodlebento-btn" href="menu.html">購入</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="section__saladbento-content">
+          <div class="section__menu-saladbento">
+            <div class="salad_text">
+              <h3>
+                <span class="number">3</span><br /><span class="title"
+                  >野菜サラダお弁当</span
+                >
+              </h3>
+              <p class="title-description">
+                野菜豊富、健康維持したいかた、サラダが
+                <br />好きな方また軽いお食事希望な方におすすめです！
+              </p>
+            </div>
+            <div class="saladbento">
+              <img
+                src="assets/images/saladbento.png"
+                alt="炊飯器からご飯を取る"
+              />
+            </div>
+          </div>
+
+          <div class="section__salad-bento">
+            <ul>
+              <li>
+                <img
+                  src="assets/images/soymixedsalad.png"
+                  alt="味噌ドレッシングミックスサラダ写真"
+                />
+                <h4 class="title">味噌ドレッシング<br />ミックスサラダ</h4>
+                <p>¥800<span>（税込）</span></p>
+                <p class="description">
+                  キャベツ、赤キャベツ、にんじん、
+                  枝豆、ピーナツ、味噌、オリーブオイル、醤油、酢、はちみつ。
+                </p>
+                <a class="section__saladbento-btn" href="menu.html">購入</a>
+              </li>
+              <li>
+                <img
+                  src="assets/images/mushroomsalad.png"
+                  alt="きのこの胡麻和え温サラダ写真"
+                />
+                <h4>きのこの胡麻和え<br />温サラダ</h4>
+                <p>¥800（税込）</p>
+                <p class="description">
+                  椎茸、エリンギ、舞茸、えのき茸、
+                  <br />水菜、ごま油、砂糖、塩、胡椒。
+                </p>
+                <a class="section__saladbento-btn" href="menu.html">購入</a>
+              </li>
+              <li>
+                <img src="assets/images/harusame.png" alt="春雨サラダ写真" />
+                <h4>春雨サラダ</h4>
+                <p>¥800（税込）</p>
+                <p class="description">
+                  人参、きゅうり、わかめ、春雨、 ごま、お酢、砂糖、ごま油、塩、
+                  胡椒。
+                </p>
+                <a class="section__saladbento-btn" href="menu.html">購入</a>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <div class="container grid grid-footer">
+        <div class="footer-logo-space">
+          <a href="index.html"
+            ><img class="logo" src="assets/images/vb_logo.png" alt="Vegibox"
+          /></a>
+        </div>
+        <div>
+          <ul class="footer-nav">
+            <li>
+              <a class="footer-link" href="about.html">Vegiboxについて</a>
+            </li>
+            <li><a class="footer-link" href="menu.html">お弁当を探す</a></li>
+            <li><a class="footer-link" href="about.html">よくある質問</a></li>
+          </ul>
+        </div>
+        <div>
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="contact.html">お問い合せ</a></li>
+            <li><a class="footer-link" href="">利用規約</a></li>
+            <li><a class="footer-link" href="">プライバシーポリシー</a></li>
+          </ul>
+        </div>
+        <div class="footer__sns_links">
+          <ul>
+            <li>
+              <a href="https://www.instagram.com/masaocooks"
+                ><ion-icon name="logo-instagram" class="sns-icon"></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a href="https://twitter.com/souljagrant91"
+                ><ion-icon name="logo-facebook" class="sns-icon"></ion-icon
+              ></a>
+            </li>
+            <li>
+              <a href="https://www.facebook.com/gcasey91"
+                ><ion-icon name="logo-twitter" class="sns-icon"></ion-icon
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <small class="footer__copyright"><span>&copy;2023 Vegibox</span></small>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

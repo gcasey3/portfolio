@@ -1,0 +1,21 @@
+.btn {
+                display: block;
+                margin: 0 auto;
+                text-align: center;
+                width: 190px;
+                font-size: 14px;
+                text-decoration: none;
+                color: #fff;
+                font-weight: 600;
+                background: hsl(29, 100, 54);
+                outline: none;
+                cursor: pointer;
+                padding: 8px;
+                // padding: 0.5em 1em;
+                font-family: 'Helvetica Neue';
+            }
+
+            .btn:hover,
+            .btn:focus-visible {
+                background-color: hsl(29 , 100, 54, 90%);
+            }

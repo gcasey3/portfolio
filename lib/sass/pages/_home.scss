@@ -1,0 +1,466 @@
+
+
+// first view 
+
+.firstView {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: -1;
+
+  &__inner {
+    max-width: 1080px;
+    width: 100%;
+    margin: 0 auto;
+    @include max(lg) {
+        width: 90vw;
+    }
+    .firstView__logo {
+      display: block;
+      width: 100%;
+      margin: 0 auto;
+
+      @include max(sm) {
+        width: 90vw;
+      }
+    }
+
+    .firstView__logoCatch {
+      display: block;
+      width: 60vw;
+      margin: 0 auto;
+      padding: 2rem 0 0;
+
+      @include max(sm) {
+        padding: 1.5rem 0 0;
+        width: 70vw;
+      }
+    }
+    p {
+        font-size: 8rem;
+        font-family: 'Yu Gothic', sans-serif;
+        text-align: center;
+        color: #246EB7;
+        font-weight: bold;
+        letter-spacing: 2px;
+        // opacity: 0;
+        // transform: translateY(100%);
+        // animation: fadeUp 1s ease-out 0.5s forwards;
+         @include max (lg) {
+            font-size: 6.4rem;
+        }
+        @include max (md) {
+            font-size: 4.7rem;
+        }
+        @include max (sm) {
+            font-size: 2.8rem;
+            padding-left: 3rem;
+        }
+
+        span {
+            color: transparent;
+            -webkit-text-stroke: 1px #246EB7; // This creates the outline
+            // Optional fallback for Firefox
+            stroke: #246EB7;
+            stroke-width: 1px;
+        }
+    }
+  }
+}
+
+// my design 
+
+.myDesign {
+    background-color: #F7F7F7;
+    padding: 39px 0 74px 0;
+    // position: relative;
+    overflow: hidden;
+
+    @include max(lg) {
+        padding: 39px 4% 74px;
+    }
+    .inner {
+        max-width: 1080px;
+        margin: 0 auto;
+    }
+    &__label {
+        font-family: 'Helvetica Neue';
+        color: #1a1a1a;
+        font-size: $fz-small;
+        font-weight: bold;
+        @include max (md) {
+            display: block;
+            text-align: center;
+        }
+    }
+    &__title {
+        font-family: 'YuGothic', sans-serif;
+        color: $accent-color;
+        font-size: $fz-large;
+        margin-top: 42px;
+        line-height: 1.7;
+        font-weight: 600;
+        @include max (md) {
+            text-align: center;
+            margin-top: 24px;
+            line-height: 1.4;
+            font-size: 3.2rem;
+        }
+    }
+    &__content {
+        display: flex;
+        justify-content: space-between;
+        gap: 32px;
+        @include max (lg) {
+            flex-direction: column;
+        }
+    }
+    &__images {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        max-width: 444px;
+        @include max (lg) {
+            max-width: 100%;
+        }
+
+        img {
+            max-width: 148px;
+            border-radius: 15px;
+
+            @include max (lg) {
+            max-width: 32%;
+        }
+        }
+    }
+
+    &__text {
+        width: 50%;
+        @include max(lg) {
+            width: 100%;
+        }
+
+        p {
+            font-size: $fz-small;
+            font-family: 'YuGothic', sans-serif;
+            font-weight: 550;
+            letter-spacing: 0.1em;
+            line-height: 1.5;
+            text-align: justify;
+
+            &:first-of-type {
+                padding-bottom: 20px;
+            }
+        }
+    }
+}
+
+// my works
+
+.myWorks {
+    padding: 80px 0;
+    @include max(lg) {
+        padding: 80px 4%;
+    }
+    .inner {
+        max-width: 1080px;
+        margin: 0 auto;
+
+        h3 {
+            font-family: 'Helvetica Neue';
+            // font-size: 8.8rem;
+            font-size: 7.2rem;
+            font-weight: 700;
+            color: #D9D9D9;
+            text-align: center;
+            @include max (md) {
+                font-size: 4rem;
+            }
+        }
+    }
+     &__Branding {
+        img {
+            display: block;
+            border-radius: 10px;
+            margin: 40px 0 60px 0;
+        }
+     }
+    
+    &__Web  {
+        &__item {
+            width: 50%;
+            @include max (md) {
+                width: 100%;
+                margin-bottom: 100px;
+            }
+        }
+            img {
+                // width: 50%;
+                display: block;
+                border-radius: 10px;
+                margin: 40px 0 20px 0;
+            }
+            h4 {
+                font-family: 'Helvetica Neue';
+                font-size: 2.4rem;
+                color: $primary-color;
+                text-align: center;
+                @include max(md) {
+                    font-size: 2rem;
+                }
+            }
+        }
+        &__Graphic {
+            margin-top: 40px;
+            &__items {
+                display: flex;
+                justify-content: space-between;
+                gap: 12px;
+                padding: 60px 0 26px 0;
+                @include max (md) {
+                    flex-direction: column;
+                    gap: 60px;
+                    padding: 32px 0 54px 0;;
+                }
+            }
+
+            &__item {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                    h4 {
+                        font-size: 2.4rem;
+                        color: $primary-color;
+                        font-family: 'Helvetica Neue';
+                        
+                    }
+            }
+            }
+        }
+
+
+        // my Skills
+
+        .mySkills {
+            padding: 80px 0 133px 0;
+            background-color: #f7f7f7;
+            @include max (md) {
+                padding: 50px 4% 133px;
+            }
+            .inner {
+                max-width: 1080px;
+                margin: 0 auto;
+                 h3 {
+                    position: relative;
+                    font-size: $fz-large;
+                    color: $accent-color;
+                    font-family: 'YuGothic', sans-serif;
+                    text-align: center;
+                    font-weight: 600;
+
+                    @include max(md) {
+                        font-size: $fz-medium;
+                    }
+                        span.en {
+                        position: absolute;
+                        top: 50%;
+                        left: 50%;
+                        transform: translate(-50%, -50%);
+                        width: 100%;
+                        opacity: 0.6;
+                        z-index: 0;
+                        pointer-events: none;
+
+                        img {
+                        width: 80%;
+                        display: block;
+                        margin: 0 auto;
+                        @include max (sm) {
+                            width: 100%;
+                        }
+                        }
+                    }
+
+                    span.jp {
+                        position: relative;
+                        z-index: 1;
+                    } 
+                }
+            }
+            &__list {
+                display: flex;
+                justify-content: space-between;
+                gap: 40px;
+                margin-top: 93px;
+                @include max(md) {
+                    flex-direction: column;
+                }
+
+            }
+            &__item {
+                // background-color: $base-color;
+                // padding: 28px 20px 70px;
+                // display: flex;
+                // justify-content: space-between;
+                // flex-direction: column;
+                // gap: 2.4rem;
+                // width: 33.333%;
+                // box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.05);
+                transition: transform 0.3s;
+                &:hover {
+                        transform: translateY(-.6rem) scale(1.1);
+                }
+                // h4 {
+                //     font-family: 'Helvetica Neue', sans-serif;
+                //     font-size: 3.2rem;
+                //     color: $primary-color;
+                //     font-weight: 400;
+                //     text-align: center;
+                // }
+
+                // span {
+                //     font-family: 'Yu Gothic', sans-serif;
+                //     font-size: 1.4rem;
+                //     color: #B3B3B3;
+                //     font-weight: 500;
+                //     text-align: center;
+                //     line-height: 1.6;
+                // }
+
+                // p {
+                //     font-family: 'Yu Gothic', sans-serif;
+                //     font-size: $fz-small;
+                //     text-align: left;
+                //     line-height: 1.6;
+                //     margin-top: 1rem;
+                // }
+                @include max (md) {
+                    width: 80%;
+                    margin: 0 auto;
+                }
+                @include max (sm) {
+                    width: 80%;
+                }
+            }
+        }
+
+        // about Me
+
+        .aboutMe {
+            // padding: 45px 0 113px 0;
+            @include max(lg) {
+                padding: 0 4%;
+            }
+            .inner {
+                max-width: 1080px;
+                margin: 0 auto;
+            }
+            &__wrapper {
+                display: flex;
+                justify-content: space-between;
+                @include max (md) {
+                    flex-direction: column-reverse;
+                }
+            }
+            &__information {
+                width: 50%;
+                @include max (md) {
+                    width: 100%;
+                }
+            }
+            &__image {
+                width: 45%;
+                @include max (md) {
+                    width: 100%;
+                }
+
+            }
+             &__label {
+                font-family: 'Helvetica Neue';
+                display: inline-block;
+                margin-top: 45px;
+                color: #1a1a1a;
+                font-size: $fz-small;
+                font-weight: bold;
+            }
+            &__title {
+                font-family: 'YuGothic', sans-serif;
+                color: $accent-color;
+                font-size: $fz-large;
+                margin: 42px 0 20px 0;
+                line-height: 1.7;
+                font-weight: 600;
+                @include max (lg) {
+                 font-size: 3.2rem;
+                }
+                @include max (md) {
+                    margin: 24px 0 20px 0;
+                    line-height: 1.4;
+                }
+            }
+            p {
+                font-size: 1.6rem;
+                font-weight: 550;
+                font-family: 'Helvetica Neue';
+                line-height: 1.7;
+                margin-bottom: 4rem;
+            }
+            .btn {
+                    margin: inherit;
+                }
+            
+        }
+
+        // blog
+
+        .myBlog {
+            padding: 74px 0 96px 0;
+            @include max (lg) {
+                padding: 74px 4% 96px;
+            }
+            .inner {
+                max-width: 1080px;
+                margin: 0 auto;
+                h3 {
+                    font-family: "Helvetica Neue";
+                    // font-size: 8.8rem;
+                    font-size: 7.2rem;
+                    font-weight: 700;
+                    color: #D9D9D9;
+                    text-align: center;
+                }
+                }
+                &__wrapper {
+                    display: flex;
+                    justify-content: space-between;
+                    gap: 16px;
+                    margin: 74px 0 47px 0;
+                    @include max (md) {
+                        flex-direction: column;
+                        gap: 60px;
+                    }
+                    img {
+                        border-radius: 10px;
+                    }
+                    h4 {
+                        font-size: $fz-small;
+                        font-family: 'YuGothic';
+                        color: #1a1a1a;
+                        padding-bottom: 12px;
+                        font-weight: 600;
+                    }
+                    p {
+                        font-size: $fz-small;
+                        font-family: 'YuGothic';
+                        color: #1a1a1a;
+                    }
+                }
+            }
+    
+
+
+
+

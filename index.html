@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moritake Grant Portfolio</title>
+    <link rel="stylesheet" href="./lib/css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="container">
+    <header class="siteHeader">
+        <div class="inner">
+            <h1 class="logo"><a href="./index.html">MORITAKE GRANT</a></h1>
+            <nav class="globalNav">
+                <ul class="globalNav__list active">
+                    <li class="globalNav__item"><a href="#first">My Design<span>私のデザイン</span></a></li>
+                    <li class="globalNav__item"><a href="./works/index.html">Works<span>作品</span></a></li>
+                    <li class="globalNav__item"><a href="#third">About<span>私について</span></a></li>
+                    <li class="globalNav__item"><a href="./blog/index.html">Blog<span>日記</span></a></li>
+                    <li class="globalNav__item"><a href="./contact/index.html">Contact<span>お問合せ</span></a></li>
+                </ul>
+            </nav>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- <section class="firstView">
+            <div class="firstView__inner">
+                <img src="./lib/img/logo.png" alt="Balance Run & Design">
+            </div>
+        </section> -->
+        <section class="firstView">
+            <div class="firstView__inner">
+                <picture class="firstView__logo">
+                <!-- This source is for smartphones (max-width: 767px) -->
+                <source srcset="./lib/img/logo_sp2.png" media="(max-width: 400px)">
+                <!-- Default image for tablets and desktops -->
+                <img src="./lib/img/logo2.png" alt="Balance Run & Design">
+                </picture>
+                <!-- <p>走る<span>ように、</span>前へ。</p> -->
+                 <picture class="firstView__logoCatch">
+                <!-- This source is for smartphones (max-width: 767px) -->
+                <source srcset="./lib/img/logocatch_sp.png" media="(max-width: 400px)">
+                <!-- Default image for tablets and desktops -->
+                <img src="./lib/img/logo_catch.png" alt="Balance Run & Design">
+                </picture>
+            </div>
+        </section>
+
+
+        <section class="myDesign" id="first">
+            <div class="inner">
+                <span class="myDesign__label">My Design</span>
+                <h2 class="myDesign__title">
+                進みながら、整え、<br>形にする。
+                </h2>
+                <div class="slider-wrapper">
+                    <ul class="slider">
+                        <li class="slide"><img src="./lib/img/bg--text.svg" alt="" /></li>
+                        <li class="slide"><img src="./lib/img/bg--text.svg" alt="" /></li>
+                    </ul>
+                    </div>
+            <div class="myDesign__content">
+                <div class="myDesign__images">
+                    <img src="./lib/img/md1.jpg" alt="">
+                    <img src="./lib/img/md2.jpg" alt="">
+                    <img src="./lib/img/md3.jpg" alt="">
+                </div>
+                <div class="myDesign__text">
+                    <p>
+                        私にとってランニングもデザインも、「目的に向かって一歩ずつ進むこと」です。速さだけでなく、バランスを取りながら小さな積み重ねを大切にしています。走る中で感じたリズムや集中力を、デザインにも丁寧に落とし込む。
+                    </p>
+                    <p>
+                        デザインを通じて、自分らしいペースで、誰かの背中をそっと押せるような存在でありたいと思っています。
+                    </p>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <section class="myWorks" id="second">
+            <div class="inner">
+                <div class="myWorks__Branding">
+                    <h3>MY BRANDING</h3>
+                    <a href="./works/scoopadoo/index.html"><img src="./lib/img/scoopadoo.jpg" alt=""></a>
+                </div>
+                <div class="myWorks__Web">
+                        <h3>WEB DESIGN</h3>
+                    <div class="myWorks__Web__item">
+                        <a href="./works/takaoworkation/index.html"><img src="./lib/img/takaoworkation.jpg" alt=""></a>
+                        <span class="tag tag-web">WEBサイト</span>
+                        <h4>TAKAO WORKATION</h4>
+                    </div>
+                </div>
+                <div class="myWorks__Graphic">
+                 <h3>GRAPHIC</h3>
+                <div class="myWorks__Graphic__items">
+                    <div class="myWorks__Graphic__item">
+                        <a href="./works/scoopadoo/index.html"><img src="./lib/img/scoopadoo0.jpg" alt=""></a>
+                        <span class="tag">ブランディング</span>
+                        <h4>SCOOPADOO</h4>
+                    </div>
+                    <div class="myWorks__Graphic__item">
+                        <a href="./works/ecodonuts/index.html"><img src="./lib/img/ecodonuts.jpg" alt=""></a>
+                        <spanc class="tag">チラシ</spanc>
+                        <h4>ECO DONUTS</h4>
+                    </div>
+                    <div class="myWorks__Graphic__item">
+                        <a href="./works/gingerfizz/index.html"><img src="./lib/img/gingerfizz.jpg" alt=""></a>
+                        <span class="tag">ロゴ</span>
+                        <h4>GINGERFIZZ</h4>
+                    </div>
+                </div>
+                <a class="btn" href="/works/index.html">View More</a>
+            </div>
+        </section>
+
+        <section class="mySkills">
+            <div class="inner">
+                    <h3>
+                        <span class="jp">お手伝いできること</span>
+                        <span class="en">
+                            <img src="./lib/img/whaticando.svg" alt="What I can do">
+                        </span>
+                    </h3>
+                <div class="mySkills__list">
+                    <div class="mySkills__item">
+                        <img src="./lib/img/visualdesign.png" alt="">
+                    </div>
+                    <div class="mySkills__item">
+                        <img src="./lib/img/cmsmanagement.png" alt="">
+                    </div>
+                    <div class="mySkills__item">
+                        <img src="./lib/img/webdevelopment.png" alt="">
+                    </div>
+                </div>
+                <!-- <div class="mySkills__list">
+                    <div class="mySkills__item">
+                        <h4>Design</h4>
+                        <span>バナー制作 / UIデザイン / <br>ポスターチラシ制作</span>
+                        <p>目的に合わせて伝わるデザインを制作。WebのUIや販促バナー、チラシまで対応します。</p>
+                    </div>
+                    <div class="mySkills__item">
+                        <h4>Coding</h4>
+                        <span>HTML・CSS / JavaScript /<br> LP・Webサイト制作</span>
+                        <p>設計に基づき、丁寧で見やすいコーディングを行います。LPから複数ページのWebサイトまで対応します。</p>
+                    </div>
+                    <div class="mySkills__item">
+                        <h4>CMS</h4>
+                        <span>WordPress移行 / CMS運用 /<br> Shopify対応</span>
+                        <p>WordPressやShopifyによるサイト構築・運用に対応。管理のしやすさも考慮して設計します。</p>
+                    </div>
+                </div> -->
+            </div>
+        </section>
+
+        <section class="aboutMe" id="third">
+            <div class="inner">
+                <div class="aboutMe__wrapper">
+                    <div class="aboutMe__information">
+                    <span class="aboutMe__label">About Me</span>
+                    <h2 class="aboutMe__title">
+                    一歩ずつ、バランスを
+                    <br>大切に進む。
+                    </h2>
+                    <p>アメリカにて出生。2016年大学を卒業、来日。<br>
+                        2019年より日本語学びつつ様々な業界を経験し、<br>
+                        日本の文化と言語を学習。<br>
+                        2023年よりデジタルハリウッド本校で、UIUXを専攻。<br>
+                        2025年よりデザイン事務所にてWebデザイナーとして勤務しております。</p>
+                        <!-- <p>Raised in California, USA, I moved to Japan after graduating
+                        university in 2016. Since 2019, I've immersed myself in Japanese culture and language, 
+                        gaining diverse industry experience. I studied UI/UX design at Digital Hollywood Tokyo from 2023 to 2024. 
+                        Currently working as a Web Designer at a design office in Tokyo.</p> -->
+                        <a class="btn" href="./contact/index.html">CONTACT ME</a>
+                    </div>
+                    <div class="aboutMe__image">
+                        <img src="./lib/img/aboutme.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="myBlog" id="fourth">
+            <div class="inner">
+                <h3>BLOG</h3>
+                <div class="myBlog__wrapper">
+                    <div class="myBlog__first">
+                        <a href=""><img src="./lib/img/blog1.jpg" alt=""></a>
+                        <span class="tag tag-blog">Life</span>
+                        <span class="tag tag-blog">Book</span>
+                        <h4>タイトル</h4>
+                        <p>2025.05.24</p>
+                    </div>
+                    <div class="myBlog__second">
+                        <a href=""><img src="./lib/img/blog2.jpg" alt=""></a>
+                         <span class="tag tag-blog">Life</span>
+                        <span class="tag tag-blog">Book</span>
+                        <h4>タイトル</h4>
+                        <p>2025.05.24</p>
+                    </div>
+                    <div class="myBlog__third">
+                        <a href=""><img src="./lib/img/blog3.jpg" alt=""></a>
+                            <span class="tag tag-blog">Life</span>
+                            <span class="tag tag-blog">Book</span>
+                            <h4>タイトル</h4>
+                            <p>2025.05.24</p>    
+                    </div>
+                </div>
+                <a class="btn" href="./blog/index.html">View More</a>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer__links">
+                <a href="https://x.com/souljagrant91"><img src="./lib/img/x.svg" alt=""></a>
+                <a href="https://www.linkedin.com/in/souljagrant/"><img src="./lib/img/linkedin.svg" alt=""></a>
+                <a href="https://www.instagram.com/designbymasao/"><img src="./lib/img/instagram.svg" alt=""></a>
+                <a href="https://www.facebook.com/gcasey91"><img src="./lib/img/facebook.svg" alt=""></a>
+            </div>
+            <p class="copyright">&copy Moritake Grant</p>
+        </footer>
+
+    </main>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script> 
+    <script src="./lib/js/main.js"></script>
+</body>
+</html>
