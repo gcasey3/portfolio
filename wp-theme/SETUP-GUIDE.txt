@@ -1,0 +1,124 @@
+=============================================
+WordPress Theme Setup Guide
+Moritake Grant Portfolio
+=============================================
+
+WHAT WAS DONE:
+Your HTML site was split into WordPress PHP template files.
+The only PHP used is simple WordPress functions - no complex code.
+
+
+=============================================
+THEME FILE STRUCTURE
+=============================================
+
+moritake-theme/
+  style.css          --> Theme info (required by WordPress)
+  functions.php      --> Loads your CSS and JS files
+  header.php         --> Shared header (used on every page)
+  footer.php         --> Shared footer (used on every page)
+  front-page.php     --> Home page (your index.html)
+  page.php           --> Default page template (fallback)
+  page-works.php     --> Works page (auto-used when slug = "works")
+  page-contact.php   --> Contact page (auto-used when slug = "contact")
+  page-blog.php      --> Blog listing page (auto-used when slug = "blog")
+  lib/               --> YOUR EXISTING ASSETS (copy from your HTML site)
+    css/main.css
+    js/main.js
+    img/(all images)
+
+
+=============================================
+HOW HTML BECAME PHP
+=============================================
+
+Only 3 things changed from your HTML:
+
+1. SHARED PARTS were split out:
+   - Header HTML --> header.php
+   - Footer HTML --> footer.php
+   - Each page calls: get_header() and get_footer()
+
+2. IMAGE/LINK PATHS were updated:
+   OLD (HTML):  ./lib/img/logo.png
+   NEW (PHP):   <?php echo get_template_directory_uri(); ?>/lib/img/logo.png
+
+   OLD (HTML):  ./works/index.html
+   NEW (PHP):   <?php echo home_url('/works/'); ?>
+
+3. HEAD SECTION uses WordPress functions:
+   OLD (HTML):  <link rel="stylesheet" href="./lib/css/main.css">
+   NEW (PHP):   <?php wp_head(); ?>  (loads CSS/JS from functions.php)
+
+
+=============================================
+PHP CHEAT SHEET (only 5 functions used!)
+=============================================
+
+<?php get_header(); ?>
+  --> Inserts header.php here
+
+<?php get_footer(); ?>
+  --> Inserts footer.php here
+
+<?php echo get_template_directory_uri(); ?>
+  --> Outputs the URL to your theme folder
+  --> Example result: https://yoursite.com/wp-content/themes/moritake-theme
+
+<?php echo home_url('/works/'); ?>
+  --> Outputs a link to a page on your site
+  --> Example result: https://yoursite.com/works/
+
+<?php wp_head(); ?>  and  <?php wp_footer(); ?>
+  --> Required by WordPress to load CSS, JS, and plugins
+
+
+=============================================
+INSTALLATION STEPS
+=============================================
+
+1. COPY YOUR ASSETS
+   Copy your existing lib/ folder (css, js, img) into:
+   moritake-theme/lib/
+
+2. UPLOAD THEME
+   Copy the entire moritake-theme/ folder to:
+   your-wordpress/wp-content/themes/moritake-theme/
+
+3. ACTIVATE THEME
+   Go to: WordPress Admin > Appearance > Themes
+   Find "Moritake Grant Portfolio" and click "Activate"
+
+4. CREATE PAGES
+   Go to: WordPress Admin > Pages > Add New
+   Create these pages with these EXACT slugs:
+
+   Page Title    |  Slug (URL)
+   --------------|------------
+   Home          |  home
+   Works         |  works
+   Contact       |  contact
+   Blog          |  blog
+
+   (Leave the page content empty - the templates handle everything)
+
+5. SET HOME PAGE
+   Go to: WordPress Admin > Settings > Reading
+   Select "A static page"
+   Homepage: select "Home"
+   Posts page: (leave empty for now)
+
+6. SET PERMALINKS
+   Go to: WordPress Admin > Settings > Permalinks
+   Select "Post name"
+   Click "Save Changes"
+
+
+=============================================
+WHAT TO DO NEXT (FUTURE IMPROVEMENTS)
+=============================================
+
+- Replace the static blog section with a real WordPress blog loop
+- Add a contact form plugin (like Contact Form 7 or WPForms)
+- Move the works/project pages (takaoworkation, vegibox, etc.) into WordPress
+- Use wp_nav_menu() to manage navigation from the WordPress admin
